@@ -1,5 +1,5 @@
 <h1>AGB</h1>
-1. Vertragsgegenstand
+1. Vertragsgegenstand </b>
 1.1. Diese AGB regeln die Geschäftsbeziehungen zwischen Memoria Fotobox (nachfolgend "Vermieter") und seinen Kunden (nachfolgend "Mieter")
 2. Vertragsabschluss
 2.1. Mietverträge kommen durch schriftliche Angebote und Auftragsbestätigungen zustande.
